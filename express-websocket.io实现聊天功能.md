@@ -38,7 +38,70 @@ app.set('view engine', 'ejs');
 //下载jquery文件放在项目根目录的javascripts目录下并引入
 <script src="javascripts/jquery3.2.1.js"></script>
 ```
+### 详细html文件
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>websocket</title>
+    <meta charset="utf-8">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="format-detection" content="telephone=no, email=no, adress=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link href="stylesheets/style.css" rel="stylesheet">
+    <style>
+        .wrap{
+            width: 100%;
+            margin-top: 10%;
+        }
+        #message{
+            float: left;
+            width: 70%;
+            height: 40px;
+            border: 1px solid #efefef;
+            padding-left: 10px;
+        }
+        #send{
+            width: 30%;
+            height: 40px;
+            line-height: 40px;
+            text-align: center;
+            background: #00B7FF;
+            color: #fff;
+            float: left;
+            border-top-right-radius: 5px;
+            border-bottom-right-radius: 5px;
+            cursor: default;
+        }
+    </style>
+</head>
+<script src="/socket.io/socket.io.js"></script>
+<script src="javascripts/jquery3.2.1.js"></script>
+<script src="https://res.wx.qq.com/mmbizwap/zh_CN/htmledition/js/vconsole/2.5.1/vconsole.min.js"></script>
+<script>
+var socket = io.connect('http://localhost:3000');
+    socket.on('news', function (res) {
+        console.log(res);
+        $("#messageBox").before('<div>'+res+'</div>');
+    });
+    $(function () {
+        $("#send").click(function () {
+            socket.emit('send',$("#message").val());
+        });
 
+    })
+</script>
+<body>
+<div class="wrap">
+    <input id="message" type="text" placeholder="请输入消息">
+    <div id="send">发消息</div>
+    <div id="messageBox"></div>
+</div>
+</body>
+</html>
+```
 # 服务器端发消息到客户端
 ```javascript
 //回复当前请求客户端
