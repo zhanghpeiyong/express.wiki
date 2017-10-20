@@ -25,4 +25,8 @@ $ pm2 delete all         # 杀死全部进程
 <img src="https://github.com/zhanghpeiyong/express/blob/master/1111111111111.jpg"/>
 
 执行pm2 monit
+
 <img src="https://github.com/zhanghpeiyong/express/blob/master/P728~1CWWN(5%5DL8424XI3JV.png"/>
+执行pm2 list
+
+<img src="F8)JK(D7$PI)@_I)}%MW9B5"/>
