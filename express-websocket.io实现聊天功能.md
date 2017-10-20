@@ -26,14 +26,17 @@ $ supervisor bin/www
 ```
 打开浏览器localhost:3000刷新页面，即可看到页面
 
-# 设置ejs为默认模板引擎，安装完的express默认为jade模板引擎
+### 设置ejs为默认模板引擎，安装完的express默认为jade模板引擎
 ```javascript
 app.set('view engine', 'jade');
 //改成
 app.set('view engine', 'ejs');
 //到项目根目录views文件下下，新建三个模板文件error.ejs,index.ejslayer.ejs,注意文件后缀名为ejs
-<script src="/socket.io/socket.io.js"></script>//前面安装完socket.io后，这里会自动到根目录下引入socket.io.js文件
-<script src="javascripts/jquery3.2.1.js"></script>//下载jquery文件放在项目根目录的javascripts目录下并引入
+
+//前面安装完socket.io后，这里会自动到根目录下引入socket.io.js文件
+<script src="/socket.io/socket.io.js"></script>
+//下载jquery文件放在项目根目录的javascripts目录下并引入
+<script src="javascripts/jquery3.2.1.js"></script>
 ```
 
 # 服务器端发消息到客户端
