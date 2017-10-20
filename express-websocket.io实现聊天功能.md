@@ -1,3 +1,25 @@
+##安装express
+```shell
+$ mkdir chat
+$ cd chat
+$ npm init  //一路回车默认
+$ npm install express --save
+```
+###或者使用express生成器安装express
+```shell
+npm install express-generator -g
+express chat
+$ cd chat 
+$ npm install
+```
+再安装supervisor模块，实现修改文件自动刷新
+```shell
+$ npm install -g supervisor
+$ cd chat
+$ supervisor bin/www 
+```
+打开浏览器localhost:3000刷新页面，即可看到页面
+
 # 服务器端发消息到客户端
 ```javascript
 //回复当前请求客户端
