@@ -1,5 +1,6 @@
+### morgan的详细使用方法见https://segmentfault.com/a/1190000007769095
 ```javascript
-//app.js文件中引入morgan木块，morgan的详细使用方法见https://segmentfault.com/a/1190000007769095
+//app.js文件中引入morgan木块，
 var logger = require('morgan');
 //打印日志到日志到控制台
 app.use(logger('dev'));
