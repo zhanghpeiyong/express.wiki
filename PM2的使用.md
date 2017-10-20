@@ -4,7 +4,7 @@
 建议在Linux或者Mac下进行，windows下出现无限弹CMD的问题
 
 安装PM2
-```shell
+```bash
 $ npm install -g pm2
 $ pm2 start app.js -i 4 //后台运行pm2，启动4个app.js 
 ```
