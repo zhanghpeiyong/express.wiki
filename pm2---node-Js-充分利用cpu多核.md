@@ -6,7 +6,8 @@
 安装PM2
 ```bash
 $ npm install -g pm2
-$ pm2 start app.js -i 4 //后台运行pm2，启动4个app.js 
+$ pm2 start app.js -i 4    #后台运行pm2，启动4个app.js 
+$ pm2 start app.js --watch #实时监控app.js的方式启动，当app.js文件有变动时，pm2会自动reload
 
 $ pm2 list               # 显示所有进程状态
 $ pm2 monit              # 监视所有进程
@@ -18,4 +19,7 @@ $ pm2 stop 0             # 停止指定的进程
 $ pm2 restart 0          # 重启指定的进程
 $ pm2 delete 0           # 杀死指定的进程
 $ pm2 delete all         # 杀死全部进程
+
+你想要监控所有被PM2管理的进程,而且同时还想监控运行这些进程的机器的状态，则自行pm2 web
+然后浏览器打开http://localhost:9615，可以看到所有服务器的信息和程序的信息
 ```
