@@ -1,4 +1,4 @@
-# 安装express(4.0版本)
+# 安装express(4.0~版本)
 
 ```shell
 $ mkdir chat
