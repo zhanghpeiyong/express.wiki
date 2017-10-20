@@ -1,5 +1,5 @@
-```javascript
 # 服务器端发消息到客户端
+```javascript
 // send to current request socket client
 socket.emit('message', "this is a test");
 
