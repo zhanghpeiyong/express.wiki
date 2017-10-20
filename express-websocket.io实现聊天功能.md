@@ -7,8 +7,9 @@ $ npm install express --save
 ```
 ###或者使用express生成器安装express
 ```shell
-npm install express-generator -g
-express chat
+$ npm install express-generator -g
+$ express -h //查看帮助信息
+$ express chat
 $ cd chat 
 $ npm install
 ```
