@@ -1,6 +1,8 @@
 # 安装express(~4.13.4版本)
 
 ```shell
+//修改npm源
+npm config set registry https://registry.npm.taobao.org
 $ mkdir chat
 $ cd chat
 $ npm init  //一路回车默认
