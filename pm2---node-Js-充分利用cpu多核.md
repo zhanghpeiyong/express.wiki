@@ -22,7 +22,8 @@ $ pm2 delete all         # 杀死全部进程
 $ pm2 start ./bin/www    #启动程序，打开http://localhost:3000可以访问了
 ```
 你想要监控所有被PM2管理的进程,而且同时还想监控运行这些进程的机器的状态，则自行pm2 web
-然后浏览器打开http://localhost:9615，可以看到所有服务器的信息和程序的信息
+然后浏览器打开http://localhost:9615
+就可以看到所有服务器的信息和程序的信息
 <img src="https://github.com/zhanghpeiyong/express/blob/master/1111111111111.jpg"/>
 
 执行pm2 monit
