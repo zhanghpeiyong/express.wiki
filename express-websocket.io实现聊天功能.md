@@ -33,7 +33,7 @@ $ supervisor bin/www
 app.set('view engine', 'jade');
 //改成
 app.set('view engine', 'ejs');
-//到项目根目录views文件下下，新建三个模板文件error.ejs,index.ejslayer.ejs,注意文件后缀名为ejs
+//到项目根目录views文件下下，新建三个模板文件error.ejs,index.ej,slayer.ejs,注意文件后缀名为ejs
 
 //前面安装完socket.io后，这里会自动到根目录下引入socket.io.js文件
 <script src="/socket.io/socket.io.js"></script>
