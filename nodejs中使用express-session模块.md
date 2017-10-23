@@ -12,7 +12,7 @@ https://github.com/expressjs/session#options
 ```javascript
 var session = require('express-session');
 app.use(session({
-    secret: 'loovee2398511122',//session秘钥
+    secret: 'loovee123456789',//session秘钥
     resave: false,
     saveUninitialized: true,
     cookie: { secure: true }
