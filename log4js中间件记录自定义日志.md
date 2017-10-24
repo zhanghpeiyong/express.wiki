@@ -9,6 +9,7 @@ $ npm install log4js
 <p>compress （默认为false） - 在滚动期间压缩备份文件（备份文件将具有.gz扩展名）</p>
 <p>level    配置日志的输出级别,ALL->TRACE->DEBUG->INFO->WARN->ERROR->FATAL->MARK->OFF八个级别</p>
 
+### 2，放到项目根目录下的config里，新建log4js配置文件
 ```json
 {
   "appenders": {
@@ -28,3 +29,31 @@ $ npm install log4js
   }
 }
 ```
+
+### 3，在bin/www启动文件里，初始化log4js配置
+```javascript
+//初始化配置log4js
+var log4js = require('log4js');
+log4js.configure('./config/log4js.json');
+```
+
+### 4，修改app.js文件
+//注释掉之前使用morgan代码，用log4js替代
+
+//var logger  = require('morgan');
+var log4js = require('log4js');
+
+//var logger = require('morgan');
+var log = log4js.getLogger("app");
+
+//http 请求日志使用log4js替代
+//var accessLogStream = FileStreamRotator.getStream({
+//    date_format: 'YYYYMMDD',
+//    filename: path.join(logDirectory, 'access-%DATE%.log'),
+//    frequency: 'daily',
+//    verbose: false
+//})
+//app.use(logger('combined',{stream:accessLogStream}));
+app.use(log4js.connectLogger(log4js.getLogger("http"), { level: 'auto' }));
+
+### 5，重启应用后，将会在log目录下看到日志文件
