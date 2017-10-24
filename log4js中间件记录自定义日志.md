@@ -58,4 +58,9 @@ var log = log4js.getLogger("app");
 app.use(log4js.connectLogger(log4js.getLogger("http"), { level: 'auto' }));
 ```
 
-### 5，重启应用后，将会在log目录下看到日志文件
+### 5，重启应用后，将会在log目录下看到日志文件,打开文件，可以看到下面内容：
+[2017-10-23 17:35:28.079] [DEBUG] users - debugdebugdebug
+[2017-10-23 17:35:28.082] [INFO] users - infoinfoinfoinfo
+[2017-10-23 17:35:28.083] [WARN] users - warnwarnwarnwarn
+[2017-10-23 17:35:28.083] [ERROR] users - errorerrorerrorerror
+[2017-10-23 17:35:28.083] [FATAL] users - fatalfatalfatalfatalfatal
