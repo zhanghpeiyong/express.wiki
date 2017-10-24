@@ -26,7 +26,7 @@ var send = () => {
         text: '嘿嘿嘿',       //邮箱内容
         html: '<b>我是最帅的</b>'
     };
-    mailOptions = '';
+    //mailOptions = '';
     transporter.sendMail(mailOptions, (error, info) => {
         if (error) {
             return console.log('发生错误啦',error);
