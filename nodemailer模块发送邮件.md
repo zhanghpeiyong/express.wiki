@@ -38,3 +38,11 @@ module.exports = {
     send:send
 };
 ```
+3,#### 在users.js加上下面代码
+```javascript
+var nodemailer = require('../common/nodemailer');
+router.get('/', function(req, res, next) {
+    nodemailer.send();
+});
+```
+4，#### 打开localhost:3000/users,就会收到测试邮件
