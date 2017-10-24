@@ -10,10 +10,10 @@ const nodemailer = require('nodemailer');
 let transporter = nodemailer.createTransport({
     host: 'smtp.qq.com',//此处，使用qq的SMTP服务器作为测试
     port: 587,
-    secure: false, // true则是465端口, false 则设置其他端口
+    secure: false,      // true则是465端口, false 则设置其他端口
     auth: {
         user: 'your@qq.com', //发件人邮箱地址
-        pass: 'pwd'  //发件人邮箱密码
+        pass: 'pwd'     //发件人邮箱密码
     }
 });
 
