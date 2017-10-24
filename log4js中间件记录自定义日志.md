@@ -58,7 +58,7 @@ var log = log4js.getLogger("app");
 app.use(log4js.connectLogger(log4js.getLogger("http"), { level: 'auto' }));
 ```
 
-### 5，重启应用后,访问 http://localhost:3000/users，将会在log目录下看到日志文件,打开文件，可以看到下面内容：
+### 5，重启应用后,访问 <a>http://localhost:3000/users</a>，将会在log目录下看到日志文件,打开文件，可以看到下面内容：
 ```log
 [2017-10-23 17:35:28.079] [DEBUG] users - debugdebugdebug
 [2017-10-23 17:35:28.082] [INFO] users - infoinfoinfoinfo
