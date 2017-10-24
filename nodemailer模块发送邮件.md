@@ -45,4 +45,4 @@ router.get('/', function(req, res, next) {
     nodemailer.send();
 });
 ```
-4，#### 打开localhost:3000/users,就会收到测试邮件
+#### 4，打开localhost:3000/users,就会收到测试邮件
