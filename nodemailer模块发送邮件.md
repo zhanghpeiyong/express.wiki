@@ -8,7 +8,7 @@ $ npm install nodemailer --save
 const nodemailer = require('nodemailer');
 //设置SMTP transport
 let transporter = nodemailer.createTransport({
-    host: 'smtp.qq.com',
+    host: 'smtp.qq.com',//此处，使用qq的SMTP服务器作为测试
     port: 587,
     secure: false, // true则是465端口, false 则设置其他端口
     auth: {
