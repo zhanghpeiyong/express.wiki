@@ -1,8 +1,8 @@
-### 1，安装log4js
+#### 1，安装log4js
 ```bash
 $ npm install log4js --save
 ```
-### 2，放到项目根目录下的config里，新建配置文件log4js.json
+#### 2，放到项目根目录下的config里，新建配置文件log4js.json
 <p>dateFile 输出到文件内</p>
 <p>filename 写入日志文件的路径</p>
 <p>pattern  日志文件的命名格式</p>
@@ -30,14 +30,14 @@ $ npm install log4js --save
 }
 ```
 
-### 3，在bin/www启动文件里，初始化log4js配置
+#### 3，在bin/www启动文件里，初始化log4js配置
 ```javascript
 //初始化配置log4js
 var log4js = require('log4js');
 log4js.configure('./config/log4js.json');
 ```
 
-### 4，修改app.js文件
+#### 4，修改app.js文件
 ```javascript
 //注释掉之前使用morgan代码，用log4js替代
 
@@ -58,7 +58,7 @@ var log = log4js.getLogger("app");
 app.use(log4js.connectLogger(log4js.getLogger("http"), { level: 'auto' }));
 ```
 
-### 5，重启应用后,访问 <a>http://localhost:3000/users</a>，将会在log目录下看到日志文件,打开文件，可以看到下面内容：
+#### 5，重启应用后,访问 <a>http://localhost:3000/users</a>，将会在log目录下看到日志文件,打开文件，可以看到下面内容：
 ```log
 [2017-10-23 17:35:28.079] [DEBUG] users - debugdebugdebug
 [2017-10-23 17:35:28.082] [INFO] users - infoinfoinfoinfo
