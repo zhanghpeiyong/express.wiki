@@ -24,7 +24,7 @@ var send = () => {
         to: 'to@loovee.com', // 多个接收人用英文逗号分开
         subject: 'Hello!!!', //邮箱主题
         text: '嘿嘿嘿',       //邮箱内容
-        html: '<b>你是最帅的</b>'
+        html: '<b>我是最帅的</b>'
     };
     mailOptions = '';
     transporter.sendMail(mailOptions, (error, info) => {
