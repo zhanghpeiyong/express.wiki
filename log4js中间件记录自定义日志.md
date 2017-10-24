@@ -38,6 +38,7 @@ log4js.configure('./config/log4js.json');
 ```
 
 ### 4，修改app.js文件
+```javascript
 //注释掉之前使用morgan代码，用log4js替代
 
 //var logger  = require('morgan');
@@ -55,5 +56,6 @@ var log = log4js.getLogger("app");
 //})
 //app.use(logger('combined',{stream:accessLogStream}));
 app.use(log4js.connectLogger(log4js.getLogger("http"), { level: 'auto' }));
+```
 
 ### 5，重启应用后，将会在log目录下看到日志文件
