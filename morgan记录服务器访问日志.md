@@ -1,4 +1,6 @@
 ### morgan的详细使用方法见https://segmentfault.com/a/1190000007769095
+morgan是nodejs中，专门用来记录http请求日志的中间件
+
 ```javascript
 //app.js文件中引入morgan木块，
 var logger = require('morgan');
