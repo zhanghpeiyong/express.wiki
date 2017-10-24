@@ -2,7 +2,7 @@
 ```bash
 $ npm install log4js --save
 ```
-### 2，放到项目根目录下的config里，新建log4js配置文件
+### 2，放到项目根目录下的config里，新建配置文件log4js.json
 <p>dateFile 输出到文件内</p>
 <p>filename 写入日志文件的路径</p>
 <p>pattern  日志文件的命名格式</p>
