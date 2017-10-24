@@ -1,6 +1,6 @@
 ### 1，安装log4js
 ```bash
-$ npm install log4js
+$ npm install log4js --save
 ```
 <p>dateFile 输出到文件内</p>
 <p>filename 写入日志文件的路径</p>
