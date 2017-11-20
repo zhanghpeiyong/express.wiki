@@ -6,6 +6,7 @@
 $ npm install -g pm2
 $ pm2 start app.js -i 4    #后台运行pm2，启动4个app.js 
 $ pm2 start app.js --watch #实时监控app.js的方式启动，当app.js文件有变动时，pm2会自动reload
+$ pm2 start ./bin/www  #启动express
 
 $ pm2 list               # 显示所有进程状态
 $ pm2 monit              # 监视所有进程
